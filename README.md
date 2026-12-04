@@ -1,6 +1,6 @@
 # Vonage Video API x Video Connector for Node starter
 
-This application is intended demonstrate the [Vonage Video API](https://developer.vonage.com/en/video/overview?source=video) [Video Connector for Node] (https://developer.vonage.com/en/video/guides/vonage-video-connector-nodejs).
+This application is intended demonstrate the [Vonage Video API](https://developer.vonage.com/en/video/overview?source=video) [Video Connector for Node](https://developer.vonage.com/en/video/guides/vonage-video-connector-nodejs).
 
 ## Get started
 
